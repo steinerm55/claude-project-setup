@@ -15,7 +15,7 @@ clinit() {
     local repo="$HOME/.claude-project-setup"
 
     if [ ! -d "$repo" ]; then
-        git clone git@github.com:steinerm55/claude-project-setup.git "$repo" --quiet
+        git clone https://github.com/steinerm55/claude-project-setup.git "$repo" --quiet
     else
         git -C "$repo" pull --quiet 2>/dev/null
     fi
@@ -37,7 +37,7 @@ clinit pilot /path  # Specify target directory
 ### Direct usage
 
 ```bash
-git clone git@github.com:steinerm55/claude-project-setup.git
+git clone https://github.com/steinerm55/claude-project-setup.git
 ./claude-project-setup/setup.sh --mode pilot /path/to/project
 ```
 
