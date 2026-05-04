@@ -1,0 +1,17 @@
+# {{PROJECT_NAME}}
+
+## Overview
+<!-- One-line description of this project -->
+
+## Tech Stack
+{{TECH_STACK}}
+
+## Project Structure
+{{PROJECT_STRUCTURE}}
+
+## Development
+{{DEV_COMMANDS}}
+
+## Conventions
+<!-- Coding conventions, naming patterns, architectural decisions -->
+<!-- Run /setup-rules to auto-generate rules from the codebase -->
